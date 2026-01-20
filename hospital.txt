@@ -1,0 +1,7 @@
+    NAME        PATIENT ID
+name:abhishek	ID:608399206
+name:RESHMA	ID:751191269
+name:jobin	ID:993917963
+name:abhishek	ID:650817029
+name:aneesh	ID:654077587
+
